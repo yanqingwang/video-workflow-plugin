@@ -32,3 +32,10 @@ A portable local form ships inside the workflow: `python workflow/scripts/config
 ## Personal config
 Both targets read the same file: `<project>/.dsh/video-workflow.config.json` or `~/.dsh/video-workflow/config.json`.
 Ledger target is `local` or `feishu`; Feishu uses the `lark-mcp-bridge` MCP server after authorization.
+
+## Install from GitHub
+- DSH: add the `dist/dsh-bundle` directory from this repo (Plugins → Add plugin) or point `plugin_manager install_bundle` at it.
+- Hermes: `hermes plugins install https://github.com/yanqingwang/video-workflow-plugin` with subdir `dist/hermes-video-workflow`, or clone and run `dist/hermes-video-workflow/install.sh`.
+- Config UI: `python workflow/scripts/config_ui.py` → http://127.0.0.1:8787
+
+Repo: https://github.com/yanqingwang/video-workflow-plugin
