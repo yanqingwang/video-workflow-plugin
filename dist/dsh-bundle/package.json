@@ -1,0 +1,28 @@
+{
+  "name": "@local/video-workflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable travel-video production workflow: constraints, environment spec, checklist and per-machine config.",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "skills",
+    "config",
+    "scripts",
+    "tests",
+    "docs",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

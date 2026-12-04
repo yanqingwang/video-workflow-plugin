@@ -1,0 +1,8 @@
+- insert:
+    - id: video-workflow-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: video-workflow
+        includeDefaultRoots: false
+        bundledSkillDir: /home/wang/wk/code/video-workflow/dist/dsh-bundle/skills
+        watch: true

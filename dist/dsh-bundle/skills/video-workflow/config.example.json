@@ -1,0 +1,35 @@
+{
+  "assetsRoot": "/path/to/photos",
+  "outputRoot": "/path/to/video-output",
+  "python": "/path/to/venv/bin/python",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "fonts": {
+    "bold": "/path/to/NotoSansCJK-Bold.ttc",
+    "regular": "/path/to/NotoSansCJK-Regular.ttc"
+  },
+  "bgm": {
+    "libraryDir": "",
+    "selectedTrack": ""
+  },
+  "outline": {
+    "confirmBeforeBuild": true,
+    "visitorReviewRounds": 2
+  },
+  "ledger": {
+    "target": "local",
+    "localVideoLedger": "/path/to/视频发布台账.md",
+    "localTextLedger": "/path/to/发布台账.md",
+    "feishu": {
+      "mcpServer": "lark-mcp-bridge",
+      "docToken": "",
+      "docUrl": ""
+    }
+  },
+  "browser": {
+    "mcpServer": "chrome-devtools",
+    "profileDir": "/path/to/.config/chrome-automation",
+    "cdpUrl": "http://127.0.0.1:9360",
+    "launchScript": "/path/to/chrome-automation.sh"
+  }
+}
