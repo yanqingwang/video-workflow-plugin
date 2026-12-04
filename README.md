@@ -35,7 +35,7 @@ Ledger target is `local` or `feishu`; Feishu uses the `lark-mcp-bridge` MCP serv
 
 ## Install from GitHub
 - DSH: add the `dist/dsh-bundle` directory from this repo (Plugins → Add plugin) or point `plugin_manager install_bundle` at it.
-- Hermes: `hermes plugins install https://github.com/yanqingwang/video-workflow-plugin` with subdir `dist/hermes-video-workflow`, or clone and run `dist/hermes-video-workflow/install.sh`.
+- Hermes: the repository root is a standalone Hermes plugin — `hermes plugins install https://github.com/yanqingwang/video-workflow-plugin` (or clone and run `./install.sh`).
 - Config UI: `python workflow/scripts/config_ui.py` → http://127.0.0.1:8787
 
 Repo: https://github.com/yanqingwang/video-workflow-plugin

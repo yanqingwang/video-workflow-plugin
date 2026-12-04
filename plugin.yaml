@@ -1,0 +1,12 @@
+name: video_workflow
+version: 0.1.0
+description: "Travel-video production workflow for Hermes: standard constraints, outline-first build, visitor-perspective iteration, publishing rules, and a local/Feishu ledger helper. Personal paths live in a per-machine config."
+author: rosswang
+kind: standalone
+platforms:
+  - linux
+  - macos
+provides_tools:
+  - video_workflow_guide
+  - video_workflow_config
+  - video_workflow_ledger
