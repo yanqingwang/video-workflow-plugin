@@ -33,6 +33,11 @@ for f in pkg.get("files", []):
 patch = open(os.path.join(ROOT, "cordis.patch.yml"), encoding="utf-8").read()
 check("video-workflow-skills" in patch, "patch row missing")
 check("bundledSkillDir" in patch, "bundled skill dir missing")
+for line in patch.splitlines():
+    if line.strip().startswith("bundledSkillDir:"):
+        value = line.split(":", 1)[1].strip()
+        check("!!js" in value, "bundledSkillDir must stay a portable !!js expression, got a hardcoded path")
+        check("/home/wang/" not in value, "bundledSkillDir contains a machine-specific path")
 
 for loc in ("en", "zh"):
     m = json.load(open(os.path.join(ROOT, "locale", loc + ".json"), encoding="utf-8"))

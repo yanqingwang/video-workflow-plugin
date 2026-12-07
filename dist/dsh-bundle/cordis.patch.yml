@@ -4,5 +4,5 @@
       config:
         providerName: video-workflow
         includeDefaultRoots: false
-        bundledSkillDir: /home/wang/wk/code/video-workflow/dist/dsh-bundle/skills
+        bundledSkillDir: !!js (() => { const p = process.getBuiltinModule('node:path'); const fs = process.getBuiltinModule('node:fs'); const cand = []; if (process.env.DSH_PROFILE_DIR) cand.push(p.join(process.env.DSH_PROFILE_DIR, 'node_modules', '@local', 'video-workflow')); try { const m = process.getBuiltinModule('node:module'); cand.push(p.dirname(m.createRequire(baseUrl).resolve('@local/video-workflow/package.json'))); } catch (e) {} for (const d of cand) { if (fs.existsSync(p.join(d, 'skills'))) return p.join(d, 'skills'); } return cand[0] || ''; })()
         watch: true

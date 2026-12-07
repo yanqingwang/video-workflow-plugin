@@ -36,17 +36,6 @@ def main():
     (dsh / "tests").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "tests" / "test_bundle.py", dsh / "tests" / "test_bundle.py")
     (dsh / "docs").mkdir(exist_ok=True)
-    # Rewrite bundledSkillDir to this machine's absolute path for deterministic loading.
-    patch = dsh / "cordis.patch.yml"
-    lines = patch.read_text(encoding="utf-8").splitlines()
-    out = []
-    for line in lines:
-        if line.strip().startswith("bundledSkillDir:"):
-            indent = line[:len(line) - len(line.lstrip())]
-            out.append(f"{indent}bundledSkillDir: {dsh / 'skills'}")
-        else:
-            out.append(line)
-    patch.write_text("\n".join(out) + "\n", encoding="utf-8")
 
     hermes = DIST / "hermes-video-workflow"
     copy_tree(ROOT / "hermes-src", hermes)
